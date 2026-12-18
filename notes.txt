@@ -1,0 +1,25 @@
+Android 15, Chrome     versionName=124.0.6367.219
+the site: 200 application/vnd.android.package-archive 802503
+the same file as signed/
+Performing Streamed Install
+Success
+    Signatures: [E9:F2:06:47:66:46:65:D8:77:6C:97:31:6E:E3:26:F6:14:6F:81:7F:16:89:A6:FE:CD:A9:F7:D8:93:4B:3C:5E]
+    Domain verification state:
+      mahmoudsparrow1.github.io: verified
+Starting: Intent { cmp=com.gnplus.academy/com.google.androidbrowserhelper.trusted.LauncherActivity }
+Status: ok
+Activity: com.gnplus.academy/com.google.androidbrowserhelper.trusted.LauncherActivity
+2-first | u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity | address bar: 0 | 
+Status: ok
+3-again | u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity | address bar: 0 | text="GN+‎" text="GN+" text="الدخول أو حساب جديد" text="دخول" text="حساب جديد" text="أهلًا وسهلًا في GN+‎" 
+4-link | u0 com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabActivity | address bar: 0 | text="GN+‎" text="GN+" text="الدخول أو حساب جديد" text="دخول" text="حساب جديد" text="اعمل حسابك" 
+Status: ok
+5-offline | u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity | address bar: 0 | 
+6-back | u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity | address bar: 0 | text="GN+‎" text="GN+" text="الدخول أو حساب جديد" text="دخول" text="حساب جديد" text="أهلًا وسهلًا في GN+‎" 
+7-drawer | u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity | address bar: 0 | text="Fri, Dec 18" text="Gmail" text="Photos" text="YouTube" text="Phone" text="Messages" 
+7b-has-it | u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity | address bar: 1 | text="GN+‎" text="GN+" text="تطبيق GN+‎" text="كورساتك ومواعيدك من أيقونة على موبايلك. مجاني، ومن غير متجر." text="GN+‎" text="هولندي وألماني" 
+7c-still | u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity | address bar: 1 | text="mahmoudsparrow1.github.io/#app" 
+Success
+8-page | u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity | address bar: 1 | text="GN+‎" text="GN+" text="تطبيق GN+‎" text="كورساتك ومواعيدك من أيقونة على موبايلك. مجاني، ومن غير متجر." text="GN+‎" text="هولندي وألماني" 
+9-page | u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity | address bar: 1 | text="mahmoudsparrow1.github.io/?x=1#app" 
+   no 'ثبّت التطبيق' on 9-page

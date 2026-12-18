@@ -1,0 +1,80 @@
+12-18 19:35:07.468  1292  1485 W SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-18 19:35:07.575  3349  3406 W Safetyhub.EmergencySearchIndexablesProvider: Caused by: java.lang.IllegalStateException: No account, cannot provide search indexables
+12-18 19:35:07.590  3349  3406 W Safetyhub.EmergencySearchIndexablesProvider: Caused by: java.lang.IllegalStateException: No account, cannot provide search indexables
+12-18 19:35:08.264  1292  1643 W GLSUser : Caused by: bpcw: Parse Proto Exception with response code 400
+12-18 19:35:08.264  1292  1643 W GLSUser : Caused by: fkhe: Protocol message contained an invalid tag (zero).
+12-18 19:35:13.032  1175  1314 W SliceDataConverter: Caused by: java.lang.reflect.InvocationTargetException
+12-18 19:35:13.032  1175  1314 W SliceDataConverter: Caused by: java.lang.RuntimeException: Can't create handler inside thread Thread[binder:1175_4,5,main] that has not called Looper.prepare()
+12-18 19:35:13.077  1175  1314 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-18 19:35:13.077  1175  1314 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-18 19:35:13.203  1175  1314 W SliceDataConverter: Caused by: java.lang.reflect.InvocationTargetException
+12-18 19:35:13.203  1175  1314 W SliceDataConverter: Caused by: java.lang.RuntimeException: Can't create handler inside thread Thread[binder:1175_4,5,main] that has not called Looper.prepare()
+12-18 19:35:13.234  1175  1314 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.<init> [class android.content.Context, class java.lang.String]
+12-18 19:35:13.243  1175  1314 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-18 19:35:13.243  1175  1314 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-18 19:35:13.253  1175  1314 W SliceDataConverter: Caused by: java.lang.reflect.InvocationTargetException
+12-18 19:35:13.253  1175  1314 W SliceDataConverter: Caused by: java.lang.RuntimeException: Can't create handler inside thread Thread[binder:1175_4,5,main] that has not called Looper.prepare()
+12-18 19:35:13.268  1175  1314 W SliceDataConverter: Caused by: java.lang.reflect.InvocationTargetException
+12-18 19:35:13.268  1175  1314 W SliceDataConverter: Caused by: java.lang.RuntimeException: Can't create handler inside thread Thread[binder:1175_4,5,main] that has not called Looper.prepare()
+12-18 19:35:15.126   577   595 E RecoverySnapshotStorage: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-18 19:35:15.541   577  1360 E RecoverySnapshotStorage: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-18 19:35:16.815  1672  1672 E A       : Caused by: com.google.android.apps.gsa.shared.speech.b.n: errorCode: 65586, engine: 2
+12-18 19:35:16.815  1672  1672 E A       : Caused by: com.google.android.apps.gsa.shared.speech.b.j: errorCode: 401, engine: 2
+12-18 19:35:17.242  1292  2180 W SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-18 19:35:17.539  1292  2180 W SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-18 19:35:19.334  1484  3610 W PeoplePU: Caused by: android.os.RemoteException: Remote stack trace:
+12-18 19:35:20.628  1484  3608 W PeoplePU: Caused by: android.os.RemoteException: Remote stack trace:
+12-18 19:35:27.618  1484  1706 W PeoplePU: Caused by: android.os.RemoteException: Remote stack trace:
+12-18 19:35:28.922  1543  1796 E AmbientMusicServiceMana: Caused by: java.lang.reflect.InvocationTargetException
+12-18 19:35:28.922  1543  1796 E AmbientMusicServiceMana: Caused by: java.lang.IllegalStateException: No underlying SoundTriggerModule available
+12-18 19:35:32.527  1484  2872 W PeoplePU: Caused by: android.os.RemoteException: Remote stack trace:
+12-18 19:35:39.828   993  4149 E BackupHelper: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-18 19:35:43.666  1292  1837 W GLSUser : Caused by: bpcw: Parse Proto Exception with response code 400
+12-18 19:35:43.666  1292  1837 W GLSUser : Caused by: fkhe: Protocol message contained an invalid tag (zero).
+12-18 19:35:44.410  1484  4065 W PeoplePU: Caused by: android.os.RemoteException: Remote stack trace:
+12-18 19:35:46.855  1672  1672 E A       : Caused by: com.google.android.apps.gsa.shared.speech.b.n: errorCode: 65586, engine: 2
+12-18 19:35:46.855  1672  1672 E A       : Caused by: com.google.android.apps.gsa.shared.speech.b.j: errorCode: 401, engine: 2
+12-18 19:35:54.995   577  1613 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.gnplus.academy/com.google.androidbrowserhelper.trusted.LauncherActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-18 19:35:55.228  4242  4242 D TWALauncherActivity: Using url from Manifest: https://mahmoudsparrow1.github.io/
+12-18 19:35:55.229  4242  4242 D TWAProviderPicker: Found TWA provider, finishing search: com.android.chrome
+12-18 19:35:55.930   577   598 I ActivityTaskManager: Displayed com.gnplus.academy/com.google.androidbrowserhelper.trusted.LauncherActivity for user 0: +935ms
+12-18 19:35:56.217   577  1863 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=https://mahmoudsparrow1.github.io/... pkg=com.android.chrome cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher (has extras)} with LAUNCH_MUL
+12-18 19:35:56.443   577  2046 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=https://mahmoudsparrow1.github.io/... flg=0x810000 pkg=com.android.chrome cmp=com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActiv
+12-18 19:35:57.668   577   598 I ActivityTaskManager: Displayed com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity for user 0: +1s247ms
+12-18 19:36:05.650  1484  2871 W PeoplePU: Caused by: android.os.RemoteException: Remote stack trace:
+12-18 19:36:07.338  1292  1567 W SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-18 19:36:07.476  1292  1567 W SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-18 19:36:07.674  1292  4507 W GLSUser : Caused by: bpcw: Parse Proto Exception with response code 400
+12-18 19:36:07.674  1292  4507 W GLSUser : Caused by: fkhe: Protocol message contained an invalid tag (zero).
+12-18 19:36:31.464   577  2140 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.gnplus.academy/com.google.androidbrowserhelper.trusted.LauncherActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-18 19:36:45.938   577  1143 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=https://mahmoudsparrow1.github.io/... flg=0x10000000 cmp=com.gnplus.academy/com.google.androidbrowserhelper.trusted.Launc
+12-18 19:36:46.174  4777  4777 D TWALauncherActivity: Using url from Intent: https://mahmoudsparrow1.github.io/#new
+12-18 19:36:46.176  4777  4777 D TWAProviderPicker: Found TWA provider, finishing search: com.android.chrome
+12-18 19:36:46.238   577  1613 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=https://mahmoudsparrow1.github.io/... pkg=com.android.chrome cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher (has extras)} with LAUNCH_MUL
+12-18 19:36:46.691   577   594 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=https://mahmoudsparrow1.github.io/... flg=0x800000 pkg=com.android.chrome cmp=com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabActivity (has ex
+12-18 19:36:47.018   577   598 I ActivityTaskManager: Displayed com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabActivity for user 0: +347ms
+12-18 19:37:01.553  1672  1672 E A       : Caused by: com.google.android.apps.gsa.shared.speech.b.n: errorCode: 65586, engine: 2
+12-18 19:37:01.553  1672  1672 E A       : Caused by: com.google.android.apps.gsa.shared.speech.b.j: errorCode: 401, engine: 2
+12-18 19:37:04.334  1270  2209 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-18 19:37:04.520   577  2138 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.gnplus.academy/com.google.androidbrowserhelper.trusted.LauncherActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-18 19:37:04.772  5002  5002 D TWALauncherActivity: Using url from Manifest: https://mahmoudsparrow1.github.io/
+12-18 19:37:04.781  5002  5002 D TWAProviderPicker: Found TWA provider, finishing search: com.android.chrome
+12-18 19:37:05.359   577   598 I ActivityTaskManager: Displayed com.gnplus.academy/com.google.androidbrowserhelper.trusted.LauncherActivity for user 0: +871ms
+12-18 19:37:05.480   577  1613 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=https://mahmoudsparrow1.github.io/... pkg=com.android.chrome cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher (has extras)} with LAUNCH_MUL
+12-18 19:37:05.607   577  1128 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=https://mahmoudsparrow1.github.io/... flg=0x810000 pkg=com.android.chrome cmp=com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActiv
+12-18 19:37:06.591   577   598 I ActivityTaskManager: Displayed com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity for user 0: +986ms
+12-18 19:37:24.187  1292  4507 W GLSUser : Caused by: bpcw: Parse Proto Exception with response code 400
+12-18 19:37:24.187  1292  4507 W GLSUser : Caused by: fkhe: Protocol message contained an invalid tag (zero).
+12-18 19:37:47.437   577   599 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (
+12-18 19:37:47.539  1270  2209 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-18 19:37:57.017   577  2143 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=https://mahmoudsparrow1.github.io/... flg=0x10000000 pkg=com.android.chrome cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher} with LAUNCH_M
+12-18 19:37:57.108   577  2143 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=https://mahmoudsparrow1.github.io/... flg=0x14002000 pkg=com.android.chrome cmp=com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity (has extras)}
+12-18 19:37:58.329   577   598 I ActivityTaskManager: Displayed com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity for user 0: +1s322ms
+12-18 19:38:53.245   577  2140 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=https://mahmoudsparrow1.github.io/... flg=0x10000000 pkg=com.android.chrome cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher} with LAUNCH_M
+12-18 19:38:53.832   577  1630 I ActivityTaskManager: START u0 {flg=0x10080000 cmp=com.android.chrome/org.chromium.chrome.browser.browserservices.ClearDataDialogActivity (has extras)} with LAUNCH_MULTIPLE from uid 10146 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-18 19:38:53.838  5020  5020 W cr_TWAClient: Caused by: java.lang.IllegalArgumentException: No service exists for scope
+12-18 19:38:53.945   577   595 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=https://mahmoudsparrow1.github.io/... flg=0x14002000 pkg=com.android.chrome cmp=com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity (has extras)}
+12-18 19:39:10.737  1672  1672 E A       : Caused by: com.google.android.apps.gsa.shared.speech.b.n: errorCode: 65586, engine: 2
+12-18 19:39:10.737  1672  1672 E A       : Caused by: com.google.android.apps.gsa.shared.speech.b.j: errorCode: 401, engine: 2
+12-18 19:39:41.188  1292  1837 W GLSUser : Caused by: bpcw: Parse Proto Exception with response code 400
+12-18 19:39:41.188  1292  1837 W GLSUser : Caused by: fkhe: Protocol message contained an invalid tag (zero).
