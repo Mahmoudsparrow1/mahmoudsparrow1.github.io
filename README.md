@@ -1,12 +1,4 @@
-<div dir="rtl">
+# GN+
 
-# منصة GN+
-
-منصة الأكاديمية: حساب لكل طالب وانستراكتور بشعار أكاديميته، كورسات جواها وحدات وملفات، تقويم وتذكير، المجموعات والحضور، والفلوس.
-
-- **الموقع:** https://mahmoudsparrow1.github.io
-- **تجربة ببيانات وهمية:** [الإدارة](https://mahmoudsparrow1.github.io/?demo=admin) · [انستراكتور](https://mahmoudsparrow1.github.io/?demo=instructor) · [طالب](https://mahmoudsparrow1.github.io/?demo=student)
-
-الريبو ده فيه كود الموقع بس، وهو مفتوح لأي حد. بيانات الطلبة والملفات والباسوردات محفوظة في قاعدة البيانات على Supabase، ومفيش حاجة منها هنا. متحطش هنا أي بيانات أو مفاتيح سرية.
-
-</div>
+The platform moved to https://gn-plus.github.io, its code to https://github.com/Gn-plus/Gn-plus.github.io.
+This address only sends people on, with the rest of their link. The open lesson in `gn-a1-a2/` stays here for now.
